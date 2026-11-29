@@ -1,15 +1,10 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="logo-dark.png">
-    <img src="logo-light.png" alt="Kiroku logo" width="220">
-  </picture>
-</p>
-
+  
 # Kiroku
 
 Track every anime season, rate every episode, write reviews, and keep a watch history. See how many people dropped or paused a show, follow other members, and get a random pick for the day.
 
-Built with plain **HTML, CSS and JavaScript**. There is no build step, no framework and no API key.
+Built with plain **HTML, CSS and JavaScript**.
 
 ## Features
 
