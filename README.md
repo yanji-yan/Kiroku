@@ -1,5 +1,3 @@
-<p align="center">
-  
 # Kiroku
 
 Track every anime season, rate every episode, write reviews, and keep a watch history. See how many people dropped or paused a show, follow other members, and get a random pick for the day.
@@ -103,7 +101,6 @@ If the API cannot be reached, a banner explains why and the built-in list (witho
 ## Known limits
 
 - Accounts, ratings, reviews, comments, watchlists, followers and notifications are saved in each visitor's own browser (`localStorage`). They are **not shared between people or devices**, so People search only finds accounts created in the same browser. Real cross-device accounts need a backend such as Supabase or Firebase.
-- Saved data keeps the old `anibai-` key prefix in `localStorage`, so accounts and ratings made before the rename to Kiroku still work.
 - "Airing today" alerts are checked when the site opens and every 5 minutes while it stays open.
 - Season labels follow AniList's entries, so a split season such as "Part 2" can appear as its own season.
 
